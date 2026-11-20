@@ -1,0 +1,8 @@
+# for i in range(1, 5):
+#     if i == 2:
+#         continue
+#     print(i)
+# else:
+#     print("Completed")
+
+# #1,3,4,completed

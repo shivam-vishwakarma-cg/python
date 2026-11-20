@@ -1,16 +1,14 @@
-choose=int(input("""enter your order 
-1 → Pizza
-2 → Burger
-3 → Pasta
-4 → Sandwich"""))
-match choose:
-    case 1:
-        print("You Selected Pizza")
-    case 2:
-        print("You Selected Burger")
-    case 3:
-        print("You Selected pasta")
-    case 4:
-        print("You Selected Sandwich")
-    case _:
-        print("Invalid menu Choice")
+
+# choice=int(input("Enter choice for food : "))
+
+# match choice:
+#     case 1:
+#         print("pizza")
+#     case 2:
+#         print("burger")
+#     case 3:
+#         print("pasta")
+#     case 4:
+#         print("sandwich")
+#     case _:
+#         print("invalid choice")

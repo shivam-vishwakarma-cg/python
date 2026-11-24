@@ -1,0 +1,1 @@
+#list, str, and sum should usually be avoided because this are built-in function or pre defined in python using of this name of variable can cause errors in  program or make us confused 

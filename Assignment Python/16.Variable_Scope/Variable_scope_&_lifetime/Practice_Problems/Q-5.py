@@ -1,0 +1,3 @@
+#Explain the difference between scope and lifetime in your own words.
+
+# lifetime is when a variable is starts in an programs like now that variable is in use so from the starting when the variable is created in the program and when it's use is ended this priod is knowns as lifetime and scope is the position of the variable where it stands like in globle,local,nonlocal (scope) this defines the variable where it stands
